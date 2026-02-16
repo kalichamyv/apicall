@@ -1,16 +1,20 @@
-# vktodotest1
+# apicall
 
-A new Flutter project.
+A Flutter application demonstrating GET and POST API calls.
+
+## Features
+- GET API call displayed using ListView
+- POST API call with form input
+- Clean Flutter project structure
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+### Prerequisites
+- Flutter SDK
+- Android Studio or VS Code
 
-A few resources to get you started if this is your first Flutter project:
+### Run the project
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```bash
+flutter pub get
+flutter run
