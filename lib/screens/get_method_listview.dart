@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 
 class DetailsPage extends StatelessWidget {
-  final String title;
-  final String body;
+  late final String title;
+  late final String body;
   const gitDetailsPage({super.key, required this.title, required this.body});
 
   @override
